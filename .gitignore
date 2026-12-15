@@ -1,0 +1,10 @@
+**/target/
+/main
+*.exe
+*.pdb
+rustlings/
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
